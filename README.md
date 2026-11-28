@@ -81,7 +81,7 @@ I'm currently completing a **6-month Full Stack Development with Agentic AI cour
 <img src="https://img.shields.io/badge/MongoDB_Compass-00A86B?style=for-the-badge&logo=mongodb&logoColor=white" />
 <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" />
 <img src="https://img.shields.io/badge/phpMyAdmin-6C78AF?style=for-the-badge&logo=phpmyadmin&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL-Basic-0284C7?style=for-the-badge" />
+<img src="https://img.shields.io/badge/SQL-0284C7?style=for-the-badge" />
 
 </td>
 </tr>
@@ -99,6 +99,7 @@ I'm currently completing a **6-month Full Stack Development with Agentic AI cour
 </div>
 
 I use AI tools as development assistants for:
+
 - Understanding code and programming concepts
 - Coding support and implementation
 - Debugging and problem-solving
@@ -113,8 +114,8 @@ I use AI tools as development assistants for:
 <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
 <img src="https://img.shields.io/badge/PowerPoint-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white" />
 <img src="https://img.shields.io/badge/Urdu_InPage-2563EB?style=for-the-badge" />
-<img src="https://img.shields.io/badge/CorelDRAW-Basic-0EA5E9?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Photoshop-Basic-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white" />
+<img src="https://img.shields.io/badge/CorelDRAW-0EA5E9?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white" />
 
 </div>
 
@@ -125,7 +126,8 @@ I use AI tools as development assistants for:
 ## ◈ GitHub Analytics
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=SairaBano55&show_icons=true&hide_border=true&bg_color=071426&title_color=38BDF8&icon_color=22D3EE&text_color=E2E8F0&rank_icon=github" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SairaBano55&layout=compact&hide_border=true&bg_color=071426&title_color=38BDF8&text_color=E2E8F0" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SairaBano55&layout=compact&hide=python&hide_border=true&bg_color=071426&title_color=38BDF8&text_color=E2E8F0" />
 
 <br/>
 
